@@ -1,0 +1,5 @@
+.venv/Lib/site-packages/chromadb/utils/batch_utils.py
+.venv
+.env
+chroma_db
+__pycache__
